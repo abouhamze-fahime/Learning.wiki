@@ -6,6 +6,8 @@ Software entities (classes, modules, functions, etc.) should be open for extensi
 
 ## Liskov Substitution Principle
 Subtypes must be substitutable for their base type.
+اشیاء در یک برنامه باید با نمونه هایی از انواع فرعی خود بدون تغییر در صحت آن برنامه قابل تعویض باشند.
+
 
 ## Interface Segregation Principle
 Clients should not be forced to depend on methods they do not use.
