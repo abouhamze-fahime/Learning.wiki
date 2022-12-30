@@ -12,6 +12,7 @@ The bundling technique in ASP.NET MVC allows us to load more than one JavaScript
 Minification technique optimizes script or CSS file size by removing unnecessary white space and comments and shortening variable names to one character.
 
 For example, consider the following JavaScript function.
+
 `sayHello = function(name){`
     `//this is comment`
     `var msg = "Hello" + name;`
@@ -19,4 +20,5 @@ For example, consider the following JavaScript function.
 `}`
 
 Minification will remove the unnecessary white spaces, comments, and shortening variable names to reduce the characters, which will reduce the size of the JavaScript file. The above JavaScript will be minimized as the following script.
+
 `sayHello=function(n){var t="Hello"+n;alert(t)}`
