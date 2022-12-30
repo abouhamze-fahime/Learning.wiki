@@ -6,7 +6,8 @@ In the above figure, the browser sends two separate requests to load two differe
 
 The bundling technique in ASP.NET MVC allows us to load more than one JavaScript file, MyJavaScriptFile-1.js and MyJavaScriptFile-2.js in one request, as shown below
 
-https://www.tutorialsteacher.com/Content/images/mvc/bundling-2.png
+![](https://www.tutorialsteacher.com/Content/images/mvc/bundling-2.png)
+
 ## Minification
 Minification technique optimizes script or CSS file size by removing unnecessary white space and comments and shortening variable names to one character.
 
