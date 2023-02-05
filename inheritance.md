@@ -2,30 +2,30 @@
 ## inheritance
 
 
-`
-public interface Clean
-{
-  public void  Clean();
-}
 
-public interface Repair
-{
-   public void Repair();
-}
+`public interface Clean`
+`{`
+  `public void  Clean();`
+`}`
 
-public class PersianCarpet : Clean ,Repair 
-{
-    public void  Clean()
-   {
-     // to clean carpet.
-   }
+`public interface Repair`
+`{`
+   `public void Repair();`
+`}`
 
-   public void Repair()
-  {
-   // to repair Persian carpet.
-  }
+`public class PersianCarpet : Clean ,Repair `
+`{`
+    `public void  Clean()`
+   `{`
+     `// to clean carpet.`
+   `}`
 
-}
+   `public void Repair()`
+  `{`
+   `// to repair Persian carpet.`
+  `}`
 
-`
+`}`
+
+
 
