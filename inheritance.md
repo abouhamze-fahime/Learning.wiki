@@ -27,9 +27,7 @@
     `public void  Clean()`
 
    `{`
-
-     `// to clean carpet.`
-
+     `// to clean carpet`
    `}`
 
    `public void Repair()`
