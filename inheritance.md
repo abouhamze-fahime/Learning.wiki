@@ -2,7 +2,7 @@
 ## inheritance
 
 
-
+`
 public interface Clean
 {
   public void  Clean();
@@ -27,5 +27,5 @@ public class PersianCarpet : Clean ,Repair
 
 }
 
-
+`
 
