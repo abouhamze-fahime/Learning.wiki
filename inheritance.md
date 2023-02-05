@@ -4,8 +4,12 @@
 
 
 `public interface Clean`
+
 `{`
+
   `public void  Clean();`
+
+
 `}`
 
 `public interface Repair`
