@@ -6,9 +6,13 @@ in order to configure file type we should add bellow service to our container:
 ## Use in Controller 
 
    `public class FileController : ControllerBase`
+
      `{`
+
         `FileExtensionContentTypeProvider file;`
+
         `public FileController(FileExtensionContentTypeProvider file)`
+
         `{
            this.file = file;
          }`
