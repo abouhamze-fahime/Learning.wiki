@@ -7,7 +7,6 @@ in order to configure file type we should add bellow service to our container:
 
   `  public class FileController : ControllerBase`
     `{`
-
         `FileExtensionContentTypeProvider file;`
         `public FileController(FileExtensionContentTypeProvider file)`
         `{`
@@ -21,7 +20,6 @@ in order to configure file type we should add bellow service to our container:
             `{`
                 `return NotFound(); //404`
             `}`
-
             `var bytes = System.IO.File.ReadAllBytes(path); //convert to byte`
             `if (!file.TryGetContentType(path , out var contentType))`
             `{`
