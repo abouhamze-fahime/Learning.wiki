@@ -1,25 +1,25 @@
 # Getting Help :
-    ### get-help scaffold-dbcontext –detailed
+  ### get-help scaffold-dbcontext –detailed
 
  ###  Scaffold-DbContext 
-*      [-Connection] <String> 
-*      [-Provider]   <String> 
-*      [-OutputDir   <String>] 
-*      [-ContextDir  <String>] 
-*      [-Context     <String>] 
-*      [-Schemas <String[]>] 
-*      [-Tables  Tables <String[]>]
-*      [-DataAnnotations] 
-*      [-UseDatabaseNames] 
-*      [-Force] 
-*      [-NoOnConfiguring] 
-*      [-Project <String>] 
-*      [-StartupProject <String>] 
-*      [-Namespace <String>] 
-*      [-ContextNamespace <String>]
-*      [-NoPluralize]
-*      [-Args <String>] 
-*      [<CommonParameters>]
+* [-Connection] <String> 
+* [-Provider]   <String> 
+* [-OutputDir   <String>] 
+* [-ContextDir  <String>] 
+* [-Context     <String>] 
+* [-Schemas <String[]>] 
+* [-Tables  Tables <String[]>]
+* [-DataAnnotations] 
+* [-UseDatabaseNames] 
+* [-Force] 
+* [-NoOnConfiguring] 
+* [-Project <String>] 
+* [-StartupProject <String>] 
+* [-Namespace <String>] 
+* [-ContextNamespace <String>]
+* [-NoPluralize]
+* [-Args <String>] 
+* [<CommonParameters>]
 
 
 ## Example 
