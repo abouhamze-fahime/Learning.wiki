@@ -19,7 +19,7 @@
 * [-ContextNamespace <String>]
 * [-NoPluralize]
 * [-Args <String>] 
-* [<CommonParameters>]
+* [CommonParameters]
 
 
 ## Example 
